@@ -1,0 +1,8 @@
+
+Phan 1 - Phan tich logic:
+
+Khi ung dung Spring Boot chua tich hop Spring Security, khong co co che xac thuc va uy quyen duoc cau hinh. DispatcherServlet se chuyen cac request den cac @RestController va cac endpoint se tra ve ket qua ma khong can dang nhap.
+
+Do do, khi truy cap '/products' ban se thay danh sach san pham ma khong can dang nhap. Nguyen nhan goc re la thieu dependency va cau hinh Spring Security nen khong co filter chain de chan request va yeu cau xac thuc.
+
+
